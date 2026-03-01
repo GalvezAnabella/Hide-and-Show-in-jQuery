@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: yellowgreen;
+    padding-top: 50px;
+}
+
+.main-card {
+    background: deeppink;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px slateblue;
+    text-align: center;
+    width: 300px;
+}
+
+/* FIX: Fixed dimensions prevent the text from jumping when image hides */
+#image-wrapper {
+    width: 200px;
+    height: 250px;
+    margin: 0 auto 20px;
+    background-color: yellow; /* Light pink background when image is gone */
+    border: 3px solid black; /* Your Dark Pink */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+#profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+.info-section p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+strong {
+    color: white; /* Dark Pink for the labels */
+}
